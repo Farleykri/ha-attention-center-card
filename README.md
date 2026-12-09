@@ -1,5 +1,22 @@
 # Attention Center Card
 
+> [!IMPORTANT]
+> **Retired in favor of [Spook](https://spook.boo/).** Attention Center Card is no longer maintained. No further updates or fixes are planned.
+>
+> For Home Assistant maintenance monitoring, use the Spook integration and its [battery](https://spook.boo/batteries-card), [unavailable-device](https://spook.boo/unavailable-devices-card), and [Repairs](https://spook.boo/repairs-card) dashboard cards.
+>
+> **[Install Spook](https://spook.boo/installation)** · [Spook on GitHub](https://github.com/frenck/spook)
+
+## Moving to Spook
+
+Follow Spook's installation guide, then configure the cards you need. Attention Center YAML does not transfer directly to Spook. Review any custom rules, thresholds, and stale-entity checks before removing this card; Spook's unavailable-device monitoring differs from individual entity monitoring.
+
+Once your replacement monitoring is in place, remove `custom:attention-center-card` from your dashboards, then remove Attention Center Card through HACS or remove its manually installed resource.
+
+## Historical Documentation
+
+The original documentation below is retained for existing installations and reference. New installations should use Spook.
+
 Attention Center is a Home Assistant custom Lovelace card that automatically finds entities needing attention and presents them as a prioritized exception list.
 
 Instead of hand-building many conditional cards, you configure broad detection rules once:
@@ -291,13 +308,4 @@ Attention Center recalculates issues when Home Assistant state or card configura
 
 ## Roadmap
 
-- Persistent acknowledgement
-- Snoozing issues
-- Home Assistant backend integration
-- Notification support
-- Repair integration support
-- Device and area-level rules
-- Dashboard actions
-- Issue history
-- Rule-builder UI
-- Importable rule packs
+Development has ended, and the former roadmap is cancelled. See [Spook](https://spook.boo/) for the recommended alternative.
